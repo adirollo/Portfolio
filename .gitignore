@@ -1,0 +1,7 @@
+# IDE editor settings
+.idea/
+
+# OS and local server files
+.DS_Store
+Thumbs.db
+*.log
